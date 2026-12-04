@@ -1,0 +1,697 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1020">
+    <title>Workspace | SDLC Genius</title>
+
+    <link rel="stylesheet" href="../css/variables.css">
+    <link rel="stylesheet" href="../css/globals.css">
+    <link rel="stylesheet" href="../css/workspace.css">
+</head>
+<body class="workspace-body">
+
+    <div class="workspace-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="workspace-sidebar" id="workspaceSidebar">
+
+            <a href="../index.html" class="brand workspace-brand">
+                <span class="brand-icon">S</span>
+                <span>SDLC <strong>Genius</strong></span>
+            </a>
+
+            <div class="sidebar-label">WORKSPACE</div>
+
+            <nav class="workspace-nav">
+                <button class="nav-item active" data-section="overview">
+                    <span>◫</span> Overview
+                </button>
+
+                <button class="nav-item" data-section="workflow">
+                    <span>◈</span> SDLC Workflow
+                </button>
+
+                <button class="nav-item" data-section="requirements">
+                    <span>▤</span> Requirements
+                </button>
+
+                <button class="nav-item" data-section="development">
+                    <span>⌘</span> Development
+                </button>
+
+                <button class="nav-item" data-section="testing">
+                    <span>✓</span> Testing & QA
+                </button>
+
+                <button class="nav-item" data-section="documents">
+                    <span>▧</span> Documents
+                </button>
+
+                <div class="sidebar-label sidebar-label-spaced">INTELLIGENCE</div>
+
+                <button class="nav-item" data-section="assistant">
+                    <span>✧</span> AI Assistant
+                    <span class="nav-tag">DEMO</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <div class="demo-notice">
+                    <span class="status-dot"></span>
+                    Prototype Environment
+                    <small>Demo workspace · Local preview</small>
+                </div>
+
+                <a href="../index.html" class="back-link">
+                    ← Back to website
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN AREA -->
+        <main class="workspace-main">
+
+            <!-- TOPBAR -->
+            <header class="workspace-topbar">
+
+                <button class="mobile-menu" id="mobileMenu" aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div class="breadcrumb">
+                    Workspace <span>/</span> <strong>Overview</strong>
+                </div>
+
+                <div class="topbar-actions">
+                    <span class="environment-label">DEMO MODE</span>
+
+                    <div class="user-profile">
+                        <div class="user-avatar">YS</div>
+                        <div>
+                            <strong>Project Admin</strong>
+                            <small>Administrator</small>
+                        </div>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- PAGE CONTENT -->
+            <div class="workspace-content">
+
+                <!-- OVERVIEW -->
+                <section class="workspace-section active" id="overview">
+
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">
+                                <span class="status-dot"></span>
+                                PROJECT OVERVIEW
+                            </div>
+
+                            <h1>Welcome to your workspace.</h1>
+
+                            <p>
+                                Manage your software development lifecycle
+                                from one intelligent workspace.
+                            </p>
+                        </div>
+
+                        <button class="btn btn-primary" id="newTaskBtn">
+                            + New Task
+                        </button>
+                    </div>
+
+                    <!-- PROJECT CARD -->
+                    <div class="project-banner">
+                        <div>
+                            <span class="project-label">ACTIVE PROJECT</span>
+                            <h2>SDLC Genius Platform</h2>
+                            <p>
+                                AI-Powered Software Engineering Studio
+                            </p>
+
+                            <div class="project-meta">
+                                <span>● In Progress</span>
+                                <span>Created: December 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="project-progress">
+                            <div class="progress-heading">
+                                <span>Overall Progress</span>
+                                <strong>68%</strong>
+                            </div>
+
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width:68%"></div>
+                            </div>
+
+                            <small>Project completion overview · Demo data</small>
+                        </div>
+                    </div>
+
+                    <!-- STATS -->
+                    <div class="stats-grid">
+
+                        <article class="stat-card">
+                            <span class="stat-icon purple">▤</span>
+                            <span class="stat-label">Requirements</span>
+                            <strong>24</strong>
+                            <small>18 documented · 6 pending</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <span class="stat-icon blue">⌘</span>
+                            <span class="stat-label">Development Tasks</span>
+                            <strong>16</strong>
+                            <small>11 completed · 5 remaining</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <span class="stat-icon green">✓</span>
+                            <span class="stat-label">Test Cases</span>
+                            <strong>32</strong>
+                            <small>27 passed · 5 pending</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <span class="stat-icon orange">▧</span>
+                            <span class="stat-label">Documents</span>
+                            <strong>12</strong>
+                            <small>Project documentation</small>
+                        </article>
+
+                    </div>
+
+                    <!-- WORKFLOW OVERVIEW -->
+                    <div class="content-card">
+
+                        <div class="card-heading">
+                            <div>
+                                <h3>Software Development Lifecycle</h3>
+                                <p>Track progress across all six development stages.</p>
+                            </div>
+
+                            <button class="text-button" data-go="workflow">
+                                View workflow →
+                            </button>
+                        </div>
+
+                        <div class="overview-stages">
+
+                            <div class="overview-stage completed">
+                                <span>✓</span>
+                                <strong>Planning</strong>
+                                <small>Completed</small>
+                            </div>
+
+                            <div class="overview-stage completed">
+                                <span>✓</span>
+                                <strong>Analysis</strong>
+                                <small>Completed</small>
+                            </div>
+
+                            <div class="overview-stage current">
+                                <span>03</span>
+                                <strong>Design</strong>
+                                <small>In Progress</small>
+                            </div>
+
+                            <div class="overview-stage">
+                                <span>04</span>
+                                <strong>Development</strong>
+                                <small>Upcoming</small>
+                            </div>
+
+                            <div class="overview-stage">
+                                <span>05</span>
+                                <strong>Testing</strong>
+                                <small>Upcoming</small>
+                            </div>
+
+                            <div class="overview-stage">
+                                <span>06</span>
+                                <strong>Deployment</strong>
+                                <small>Upcoming</small>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- LOWER GRID -->
+                    <div class="dashboard-grid">
+
+                        <div class="content-card">
+                            <div class="card-heading">
+                                <div>
+                                    <h3>Recent Activity</h3>
+                                    <p>Latest project updates.</p>
+                                </div>
+                            </div>
+
+                            <div class="activity-list">
+                                <div class="activity-item">
+                                    <span class="activity-icon purple">▤</span>
+                                    <div>
+                                        <strong>Requirements updated</strong>
+                                        <small>Functional requirements reviewed</small>
+                                    </div>
+                                    <time>Today</time>
+                                </div>
+
+                                <div class="activity-item">
+                                    <span class="activity-icon blue">◈</span>
+                                    <div>
+                                        <strong>Design phase started</strong>
+                                        <small>System architecture planning</small>
+                                    </div>
+                                    <time>Yesterday</time>
+                                </div>
+
+                                <div class="activity-item">
+                                    <span class="activity-icon green">✓</span>
+                                    <div>
+                                        <strong>Project initialized</strong>
+                                        <small>Workspace configuration completed</small>
+                                    </div>
+                                    <time>Recently</time>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <div class="card-heading">
+                                <div>
+                                    <h3>AI Project Assistant</h3>
+                                    <p>Explore AI-assisted project workflows.</p>
+                                </div>
+                                <span class="demo-badge">SIMULATION</span>
+                            </div>
+
+                            <div class="assistant-preview">
+                                <div class="assistant-symbol">✧</div>
+                                <strong>Your development companion</strong>
+                                <p>
+                                    Explore requirement analysis, project
+                                    documentation and development suggestions.
+                                </p>
+
+                                <button class="btn btn-secondary" data-go="assistant">
+                                    Open AI Assistant →
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </section>
+
+                <!-- WORKFLOW -->
+                <section class="workspace-section" id="workflow">
+
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">PROJECT MANAGEMENT</div>
+                            <h1>SDLC Workflow</h1>
+                            <p>Explore the six stages of software development.</p>
+                        </div>
+                    </div>
+
+                    <div class="workflow-detail-grid">
+
+                        <article class="workflow-detail-card completed">
+                            <span class="stage-index">01</span>
+                            <span class="stage-status">COMPLETED</span>
+                            <h3>Planning</h3>
+                            <p>Define project objectives, scope, resources and feasibility.</p>
+                            <small>Project scope · Feasibility · Timeline</small>
+                        </article>
+
+                        <article class="workflow-detail-card completed">
+                            <span class="stage-index">02</span>
+                            <span class="stage-status">COMPLETED</span>
+                            <h3>Requirement Analysis</h3>
+                            <p>Identify and organize functional and non-functional requirements.</p>
+                            <small>SRS · User requirements · Use cases</small>
+                        </article>
+
+                        <article class="workflow-detail-card current">
+                            <span class="stage-index">03</span>
+                            <span class="stage-status">IN PROGRESS</span>
+                            <h3>System Design</h3>
+                            <p>Define system architecture, modules, database and interfaces.</p>
+                            <small>Architecture · Database · UML</small>
+                        </article>
+
+                        <article class="workflow-detail-card">
+                            <span class="stage-index">04</span>
+                            <span class="stage-status">UPCOMING</span>
+                            <h3>Development</h3>
+                            <p>Transform approved designs into functional software.</p>
+                            <small>Implementation · Code · Integration</small>
+                        </article>
+
+                        <article class="workflow-detail-card">
+                            <span class="stage-index">05</span>
+                            <span class="stage-status">UPCOMING</span>
+                            <h3>Testing & QA</h3>
+                            <p>Validate functionality, reliability and software quality.</p>
+                            <small>Test cases · Defects · Quality assurance</small>
+                        </article>
+
+                        <article class="workflow-detail-card">
+                            <span class="stage-index">06</span>
+                            <span class="stage-status">UPCOMING</span>
+                            <h3>Deployment</h3>
+                            <p>Prepare, release and maintain the software application.</p>
+                            <small>Release · Monitoring · Maintenance</small>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- REQUIREMENTS -->
+                <section class="workspace-section" id="requirements">
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">ANALYSIS MODULE</div>
+                            <h1>Requirements</h1>
+                            <p>Organize functional and non-functional requirements.</p>
+                        </div>
+                        <button class="btn btn-primary" id="addRequirementBtn">
+                            + Add Requirement
+                        </button>
+                    </div>
+
+                    <div class="content-card">
+                        <div class="card-heading">
+                            <div>
+                                <h3>Requirement Register</h3>
+                                <p>Illustrative project requirements.</p>
+                            </div>
+                            <span class="demo-badge">DEMO DATA</span>
+                        </div>
+
+                        <div class="table-wrapper">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Requirement</th>
+                                        <th>Type</th>
+                                        <th>Priority</th>
+                                        <th>Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="requirementsTable">
+                                    <tr>
+                                        <td>REQ-001</td>
+                                        <td>User Authentication</td>
+                                        <td>Functional</td>
+                                        <td>High</td>
+                                        <td><span class="table-status complete">Approved</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>REQ-002</td>
+                                        <td>Project Management</td>
+                                        <td>Functional</td>
+                                        <td>High</td>
+                                        <td><span class="table-status complete">Approved</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>REQ-003</td>
+                                        <td>System Performance</td>
+                                        <td>Non-functional</td>
+                                        <td>Medium</td>
+                                        <td><span class="table-status pending">Review</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- DEVELOPMENT -->
+                <section class="workspace-section" id="development">
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">IMPLEMENTATION MODULE</div>
+                            <h1>Development</h1>
+                            <p>Monitor implementation tasks and development progress.</p>
+                        </div>
+                        <button class="btn btn-primary" id="addDevTaskBtn">
+                            + Add Task
+                        </button>
+                    </div>
+
+                    <div class="dashboard-grid">
+                        <div class="content-card">
+                            <h3>Development Summary</h3>
+                            <div class="development-summary">
+                                <div><strong>16</strong><small>Total Tasks</small></div>
+                                <div><strong>11</strong><small>Completed</small></div>
+                                <div><strong>5</strong><small>Remaining</small></div>
+                            </div>
+                        </div>
+
+                        <div class="content-card">
+                            <h3>Technology Stack</h3>
+                            <div class="tech-stack">
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                                <span>JavaScript</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="content-card">
+                        <div class="card-heading">
+                            <div>
+                                <h3>Development Tasks</h3>
+                                <p>Illustrative implementation tasks.</p>
+                            </div>
+                            <span class="demo-badge">DEMO DATA</span>
+                        </div>
+
+                        <div class="task-list" id="developmentTaskList">
+                            <div class="task-item">
+                                <span class="task-check">✓</span>
+                                <span>Backend project initialization</span>
+                                <span class="table-status complete">Completed</span>
+                            </div>
+                            <div class="task-item">
+                                <span class="task-check">✓</span>
+                                <span>Authentication API implementation</span>
+                                <span class="table-status complete">Completed</span>
+                            </div>
+                            <div class="task-item">
+                                <span class="task-check pending-check">○</span>
+                                <span>Frontend workspace implementation</span>
+                                <span class="table-status pending">In Progress</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- TESTING -->
+                <section class="workspace-section" id="testing">
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">QUALITY MODULE</div>
+                            <h1>Testing & Quality Assurance</h1>
+                            <p>Review test coverage and validation activities.</p>
+                        </div>
+                        <button class="btn btn-primary" id="addTestBtn">
+                            + Add Test Case
+                        </button>
+                    </div>
+
+                    <div class="stats-grid">
+                        <article class="stat-card">
+                            <span class="stat-label">Total Test Cases</span>
+                            <strong>32</strong>
+                            <small>Illustrative test suite</small>
+                        </article>
+                        <article class="stat-card">
+                            <span class="stat-label">Passed</span>
+                            <strong>27</strong>
+                            <small>84% of test cases</small>
+                        </article>
+                        <article class="stat-card">
+                            <span class="stat-label">Pending</span>
+                            <strong>5</strong>
+                            <small>Awaiting execution</small>
+                        </article>
+                    </div>
+
+                    <div class="content-card">
+                        <h3>Testing Activities</h3>
+                        <div class="testing-list">
+                            <div class="testing-item">
+                                <strong>Unit Testing</strong>
+                                <span class="table-status complete">Completed</span>
+                            </div>
+                            <div class="testing-item">
+                                <strong>Integration Testing</strong>
+                                <span class="table-status pending">In Progress</span>
+                            </div>
+                            <div class="testing-item">
+                                <strong>System Testing</strong>
+                                <span class="table-status pending">Upcoming</span>
+                            </div>
+                            <div class="testing-item">
+                                <strong>Acceptance Testing</strong>
+                                <span class="table-status pending">Upcoming</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- DOCUMENTS -->
+                <section class="workspace-section" id="documents">
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">DOCUMENTATION MODULE</div>
+                            <h1>Project Documents</h1>
+                            <p>Centralized access to software project documentation.</p>
+                        </div>
+                        <button class="btn btn-primary" id="newDocumentBtn">
+                            + New Document
+                        </button>
+                    </div>
+
+                    <div class="document-grid">
+                        <article class="document-card">
+                            <span>▤</span>
+                            <h3>Software Requirement Specification</h3>
+                            <p>SRS documentation and project requirements.</p>
+                            <small>Documentation template</small>
+                        </article>
+
+                        <article class="document-card">
+                            <span>◈</span>
+                            <h3>System Design Document</h3>
+                            <p>Architecture and design specifications.</p>
+                            <small>Documentation template</small>
+                        </article>
+
+                        <article class="document-card">
+                            <span>⌘</span>
+                            <h3>Technical Documentation</h3>
+                            <p>Technical details and implementation notes.</p>
+                            <small>Documentation template</small>
+                        </article>
+
+                        <article class="document-card">
+                            <span>✓</span>
+                            <h3>Test Plan</h3>
+                            <p>Testing strategy and quality objectives.</p>
+                            <small>Documentation template</small>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- AI ASSISTANT -->
+                <section class="workspace-section" id="assistant">
+                    <div class="page-heading">
+                        <div>
+                            <div class="eyebrow">INTELLIGENCE MODULE</div>
+                            <h1>AI Project Assistant</h1>
+                            <p>Explore an AI-assisted software engineering workflow.</p>
+                        </div>
+                        <span class="demo-badge">SIMULATED PROTOTYPE</span>
+                    </div>
+
+                    <div class="assistant-layout">
+
+                        <div class="content-card assistant-chat">
+                            <div class="chat-header">
+                                <div class="assistant-symbol">✧</div>
+                                <div>
+                                    <strong>SDLC Genius Assistant</strong>
+                                    <small>Interactive prototype · No live AI connection</small>
+                                </div>
+                            </div>
+
+                            <div class="chat-messages" id="chatMessages">
+                                <div class="chat-message assistant-message">
+                                    Hello! I'm your SDLC project assistant.
+                                    Try asking me about project requirements,
+                                    software design or testing.
+                                </div>
+                            </div>
+
+                            <form class="chat-input-area" id="assistantForm">
+                                <input
+                                    type="text"
+                                    id="assistantInput"
+                                    placeholder="Ask about your software project..."
+                                    autocomplete="off"
+                                    required
+                                >
+                                <button class="btn btn-primary" type="submit">
+                                    Send ↑
+                                </button>
+                            </form>
+                        </div>
+
+                        <div class="content-card assistant-tools">
+                            <h3>Explore Capabilities</h3>
+                            <p>Try the available prototype actions.</p>
+
+                            <button class="assistant-tool" data-prompt="Help me define functional requirements.">
+                                <span>▤</span>
+                                <div>
+                                    <strong>Requirement Analysis</strong>
+                                    <small>Explore functional requirements</small>
+                                </div>
+                            </button>
+
+                            <button class="assistant-tool" data-prompt="Suggest a system architecture for my project.">
+                                <span>◈</span>
+                                <div>
+                                    <strong>System Design</strong>
+                                    <small>Explore architecture suggestions</small>
+                                </div>
+                            </button>
+
+                            <button class="assistant-tool" data-prompt="Create a basic software testing strategy.">
+                                <span>✓</span>
+                                <div>
+                                    <strong>Testing Strategy</strong>
+                                    <small>Explore software testing ideas</small>
+                                </div>
+                            </button>
+
+                            <p class="prototype-disclaimer">
+                                These interactions use predefined demonstration
+                                responses. They do not call a live AI model.
+                            </p>
+                        </div>
+
+                    </div>
+                </section>
+
+            </div>
+
+            <footer class="workspace-footer">
+                SDLC Genius · AI-Powered Software Engineering Studio
+                <span>Prototype Preview · 2026</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="../js/workspace.js"></script>
+
+</body>
+</html>
