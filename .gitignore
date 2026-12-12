@@ -1,5 +1,5 @@
 
-# Application logs
+# Application log
 backend/logs/
 
 # Environment variables and secrets
