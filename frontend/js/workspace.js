@@ -9,7 +9,6 @@ document.addEventListener("DOMContentLoaded", () => {
     initializeWorkspaceNavigation();
     initializeMobileSidebar();
     initializeSectionActions();
-    initializeTaskActions();
     initializeAssistant();
 });
 
@@ -210,24 +209,38 @@ function addTestCase() {
 
     if (!title || !title.trim()) return;
 
-    const table = document.querySelector("#testing .workspace-table");
+    const description = prompt("Enter test case description:");
 
-    if (!table) {
-        showNotification("Test case table was not found.");
+    if (!description || !description.trim()) return;
+
+    const tableBody = document.getElementById("testCaseTableBody");
+
+    if (!tableBody) {
+        showNotification("Test case table body was not found.");
         return;
     }
 
-    const row = table.insertRow(-1);
+    const row = document.createElement("tr");
 
     row.innerHTML = `
         <td>TC-${Date.now().toString().slice(-5)}</td>
         <td>${escapeHTML(title.trim())}</td>
-        <td>Not executed</td>
-        <td><span class="status-label status-pending">Pending</span></td>
+        <td>${escapeHTML(description.trim())}</td>
+        <td><span class="table-status pending">Pending</span></td>
     `;
 
-    showNotification("Test case added to demo workspace.");
+    tableBody.appendChild(row);
+
+    const total = document.getElementById("totalTestCases");
+    const passed = document.getElementById("passedTestCases");
+    const pending = document.getElementById("pendingTestCases");
+
+    if (total) total.textContent = Number(total.textContent) + 1;
+    if (pending) pending.textContent = Number(pending.textContent) + 1;
+
+    showNotification("Test case added successfully!");
 }
+
 
 /* =========================================
    7. DOCUMENT CREATION
