@@ -12,7 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
     initializeAssistant();
 });
 
-
 /* =========================================
    1. SIDEBAR NAVIGATION
 ========================================= */
