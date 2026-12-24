@@ -501,6 +501,7 @@
                     </div>
                 </section>
 
+
                 <!-- TESTING -->
                 <section class="workspace-section" id="testing">
                     <div class="page-heading">
@@ -517,21 +518,66 @@
                     <div class="stats-grid">
                         <article class="stat-card">
                             <span class="stat-label">Total Test Cases</span>
-                            <strong>32</strong>
+                            <strong id="totalTestCases">32</strong>
                             <small>Illustrative test suite</small>
                         </article>
                         <article class="stat-card">
                             <span class="stat-label">Passed</span>
-                            <strong>27</strong>
+                            <strong id="passedTestCases">27</strong>
                             <small>84% of test cases</small>
                         </article>
                         <article class="stat-card">
                             <span class="stat-label">Pending</span>
-                            <strong>5</strong>
+                            <strong id="pendingTestCases">5</strong>
                             <small>Awaiting execution</small>
                         </article>
                     </div>
 
+                    <!-- Test Case Register -->
+                    <div class="content-card">
+                        <div class="card-heading">
+                            <div>
+                                <h3>Test Case Register</h3>
+                                <p>Manage and track your software test cases.</p>
+                            </div>
+                            <span class="demo-badge">DEMO DATA</span>
+                        </div>
+
+                        <div class="table-wrapper">
+                            <table class="data-table" id="testCaseTable">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>TEST CASE</th>
+                                        <th>DESCRIPTION</th>
+                                        <th>STATUS</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="testCaseTableBody">
+                                    <tr>
+                                        <td>TC-001</td>
+                                        <td>Login Validation</td>
+                                        <td>Verify user login with valid credentials.</td>
+                                        <td><span class="table-status complete">Passed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>TC-002</td>
+                                        <td>Project Creation</td>
+                                        <td>Verify creation of a new software project.</td>
+                                        <td><span class="table-status complete">Passed</span></td>
+                                    </tr>
+                                    <tr>
+                                        <td>TC-003</td>
+                                        <td>Requirements Module</td>
+                                        <td>Verify requirement creation and display.</td>
+                                        <td><span class="table-status pending">Pending</span></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Existing Testing Activities -->
                     <div class="content-card">
                         <h3>Testing Activities</h3>
                         <div class="testing-list">
